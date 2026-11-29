@@ -22,4 +22,4 @@ A file belongs to shard `crc32(name) % N`, so every file is handled by exactly o
 
 ## What it does not do yet
 
-Model 1 only, ATOM records only, first alternate location only. No ligands, no side chains, no tensor output, no sequence-database joins. Residues outside the 20 standard amino acids become `X`. The tests use one real entry (1CRN from the RCSB Protein Data Bank); throughput on a large archive has not been measured.
+Model 1 only, ATOM records only, first alternate location only. No ligands, no side chains, no tensor output, no sequence-database joins. Residues outside the 20 standard amino acids become `X`. The tests use one real entry (1CRN from the RCSB Protein Data Bank).
