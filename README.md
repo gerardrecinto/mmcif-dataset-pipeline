@@ -1,5 +1,7 @@
 # mmcifds
 
+**Live site:** [https://gerardrecinto.github.io/mmcif-dataset-pipeline/](https://gerardrecinto.github.io/mmcif-dataset-pipeline/)
+
 Turns a folder of mmCIF files into one JSONL record per protein chain (sequence and C-alpha coordinates). It splits work across SLURM array tasks or Kubernetes indexed Job pods, and a killed run picks up where it stopped. Python 3.9+, standard library only.
 
 ## Run it
